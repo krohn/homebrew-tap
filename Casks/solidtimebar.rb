@@ -1,6 +1,6 @@
 cask "solidtimebar" do
-  version "2.2.0"
-  sha256 "c541065328a847632a09df0940bb2353517187b775cc8d3052acfdbdc9f914af"
+  version "2.2.1"
+  sha256 "338170c57db961c01e7a2bac02232ee7259bba10f8fe03a92e2999fe7f56111f"
 
   url "https://github.com/krohn/macos-solidtimebar/releases/download/v#{version}/SolidtimeBar-#{version}.dmg"
   name "SolidtimeBar"
